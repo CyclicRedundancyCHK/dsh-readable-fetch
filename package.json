@@ -1,0 +1,43 @@
+{
+  "name": "dsh-readable-fetch",
+  "version": "1.0.0",
+  "description": "Read structured text, script-heavy pages and long documents through web_fetch in DSH.",
+  "type": "module",
+  "license": "MIT",
+  "author": "CyclicRedundancyCHK",
+  "repository": "github:CyclicRedundancyCHK/dsh-readable-fetch",
+  "keywords": ["dsh-plugin", "web-fetch", "yaml", "html", "gb18030"],
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "locale", "examples", "cordis.patch.yml", "README.zh-CN.md", "VALIDATION.md"],
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.1 <0.4.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:dsh": "node test/harness.js"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-web": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.1 <0.4.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-web": { "optional": true }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.20.0",
+    "html-encoding-sniffer": "7.0.0",
+    "htmlparser2": "12.0.0",
+    "undici": "8.14.1"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-web": "0.2.2-rc.5"
+  }
+}

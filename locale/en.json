@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Readable fetch",
+    "description": "An optional web_fetch provider for HTML, YAML, source code and paged text."
+  }
+}

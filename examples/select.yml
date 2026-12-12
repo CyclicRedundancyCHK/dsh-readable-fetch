@@ -1,0 +1,5 @@
+# For stock profiles. The web row replaces its configuration as a unit.
+# Preserve any custom searchProvider setting here.
+- id: web
+  config:
+    fetchProvider: readable-http
