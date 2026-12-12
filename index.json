@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Readable Fetch",
+    "zh": "DSH 网页正文与源码抓取"
+  },
+  "description": {
+    "en": "Independent community bundle by CyclicRedundancyCHK",
+    "zh": "CyclicRedundancyCHK 发布的独立社区插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-readable-fetch",
+      "title": {
+        "en": "Readable fetch",
+        "zh": "网页正文与源码抓取"
+      },
+      "description": {
+        "en": "An optional web_fetch provider for HTML, YAML, source code and paged text.",
+        "zh": "为 web_fetch 增加可选提供方，读取网页正文、YAML、脚本源码和长文后续页。"
+      },
+      "author": "CyclicRedundancyCHK",
+      "homepage": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch#readme",
+      "repository": {
+        "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch"
+      },
+      "metadata": {
+        "keywords": [
+          "web_fetch",
+          "YAML",
+          "TOML",
+          "GB18030",
+          "HTML",
+          "JavaScript"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797087409,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch",
+            "commit": "578f87f78730751d12c89173ee90ba3241fac5bf"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.1 <0.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}
